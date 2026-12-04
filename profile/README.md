@@ -16,7 +16,7 @@ Your vault is encrypted on your device. The server only ever sees ciphertext.</p
 
 | Repository | What it is |
 |---|---|
-| [liso](https://github.com/Liso-Vault/liso) | Liso 2: apps, sync server, SDKs, CLI/MCP, extension, crypto spec |
+| [liso](https://github.com/Liso-Vault/liso) | Liso: apps, sync server, SDKs, CLI/MCP, extension, crypto spec |
 | [website](https://github.com/Liso-Vault/website) | lisovault.com |
 
 Liso v1 code is kept on the [`v1` branch](https://github.com/Liso-Vault/liso/tree/v1). Older v1 repositories are archived.
